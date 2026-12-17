@@ -1,0 +1,10 @@
+{
+  "name": "nail-booking",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node test/test.js && node test/gas.test.js",
+    "build": "node build.js",
+    "build:gas": "node build-gas.js"
+  }
+}

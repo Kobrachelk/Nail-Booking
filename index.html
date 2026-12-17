@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>คิวทำเล็บ</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💅</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Itim&family=Mali:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="toast" role="alert"></div>
+<main>
+  <h1>💅 คิวทำเล็บ</h1>
+  <p class="sub" id="today"></p>
+  <div class="bar"><button id="bn" class="p">🔔 เปิดการแจ้งเตือน</button><button id="ex">📥 ส่งออกทั้งหมด (.ics)</button><span class="meta" id="ns"></span></div>
+  <div id="list"></div>
+  <p class="note">🔔 แจ้งเตือนในแอปทำงานเมื่อเปิดหน้านี้ไว้ • ต้องการเตือนแม้ปิดแอป ให้กด “ลงปฏิทิน” • ข้อมูลเก็บในเบราว์เซอร์เครื่องนี้</p>
+</main>
+<button class="fab p" id="add">➕ เพิ่มคิว</button>
+<div id="sheet"><div class="panel">
+  <h2 id="st" style="margin-top:0;color:var(--ink)">เพิ่มคิว</h2>
+  <label>👩 ชื่อลูกค้า</label><input id="f_name">
+  <label>✉️ อีเมลลูกค้า (ไว้ส่งนัด/บันทึกลงปฏิทินส่วนตัว)</label><input id="f_email" type="email" inputmode="email" placeholder="name@example.com">
+  <div class="row"><div><label>📅 วันที่</label><input id="f_date" type="date"></div><div><label>⏰ เวลา</label><input id="f_time" type="time"></div></div>
+  <div class="row"><div><label>💅 บริการ</label><select id="f_svc"><option>มือ</option><option>เท้า</option><option>มือเท้า</option><option>อื่น ๆ</option></select></div>
+  <div><label>📍 สถานที่</label><select id="f_place"><option>ที่ร้าน</option><option>รพ.</option><option>นอกสถานที่</option></select></div></div>
+  <label>🔔 แจ้งเตือนก่อน</label>
+  <select id="f_rem"><option value="0">ตรงเวลา</option><option value="30">30 นาที</option><option value="60" selected>1 ชั่วโมง</option><option value="180">3 ชั่วโมง</option><option value="1440">1 วัน</option></select>
+  <label>📝 หมายเหตุ</label><textarea id="f_note" rows="2"></textarea>
+  <label style="display:flex;gap:8px;align-items:center;color:var(--ink)"><input id="f_ok" type="checkbox" style="width:auto"> ✅ ยืนยันคิวแล้ว</label>
+  <div class="bar" style="margin-top:14px"><button class="p" id="save">💾 บันทึก</button><button id="cancel">ยกเลิก</button></div>
+</div></div>
+<script src="lib.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
